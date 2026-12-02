@@ -1,4 +1,4 @@
-This library abstracts existing graphics APIs (Metal and Vulkan) into a Rust safe GPU compute library.
+This library abstracts existing graphics APIs (Metal and Vulkan) into a Rust library, which allows users to write Rust code that runs on the GPU.
 It is loosley based on Sebastian Aaltonen's blog post [No Graphics API](https://www.sebastianaaltonen.com/blog/no-graphics-api).
 
 TL;DR the current Graphics APIs (DirectX, OpenGL, Vulkan, Metal) were all originally designed for very old GPUs and as they modernised, they have all converged to a similar architecuture.
